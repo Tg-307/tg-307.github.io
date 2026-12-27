@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030917">
+  <meta name="description" content="Tanishk Gupta, CSE undergraduate at IIIT Guwahati. Explore my software engineering work, full-stack projects and applied machine learning.">
+  <title>Tanishk Gupta — Software Engineering Portfolio</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/earth.webp" as="image">
+  <link rel="stylesheet" href="assets/portfolio.css">
+  <script defer src="assets/portfolio.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="ic-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="ic-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.5 2h-17C2.7 2 2 2.7 2 3.5v17c0 .83.7 1.5 1.5 1.5h17c.83 0 1.5-.67 1.5-1.5v-17c0-.8-.67-1.5-1.5-1.5ZM8 19H5V9.5h3V19ZM6.5 8.22a1.73 1.73 0 1 1 0-3.46 1.73 1.73 0 0 1 0 3.46ZM19 19h-3v-4.64c0-1.1-.02-2.53-1.54-2.53-1.54 0-1.78 1.2-1.78 2.45V19h-3V9.5h2.87v1.3h.04c.4-.75 1.38-1.54 2.84-1.54 3.03 0 3.57 2 3.57 4.57V19Z"/></symbol>
+  <symbol id="ic-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.3 11.3 0 0 0-3.58 22c.57.1.78-.25.78-.55l-.02-2.1c-3.14.68-3.81-1.33-3.81-1.33-.51-1.31-1.26-1.66-1.26-1.66-1.02-.7.08-.68.08-.68 1.14.08 1.74 1.17 1.74 1.17 1 1.73 2.64 1.23 3.28.94.1-.73.39-1.23.72-1.51-2.51-.28-5.15-1.26-5.15-5.59 0-1.23.44-2.24 1.17-3.03-.12-.28-.51-1.43.11-2.99 0 0 .95-.31 3.11 1.15a10.7 10.7 0 0 1 5.66 0c2.16-1.46 3.1-1.15 3.1-1.15.62 1.56.23 2.71.12 2.99.73.79 1.16 1.8 1.16 3.03 0 4.35-2.64 5.3-5.16 5.58.4.35.77 1.04.77 2.1l-.02 3.08c0 .3.21.66.78.55A11.3 11.3 0 0 0 12 .9Z"/></symbol>
+  <symbol id="ic-leetcode" viewBox="0 0 24 24"><path stroke-width="2.5" d="m15.3 2-10 10a3.6 3.6 0 0 0 0 5.2l3.55 3.56a3.8 3.8 0 0 0 5.4 0l2.7-2.64M8.2 9.1a4.5 4.5 0 0 1 6.47 0l2.12 2.14M11.4 14.8H21"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="ic-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.9"/></symbol>
+  <symbol id="ic-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="ic-cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="ic-flip" viewBox="0 0 24 24"><path d="M6 7 3 10l3 3M3 10c3-5 16-5 18 1 1.5 5-6 7.5-11 6M10 4v16M14 4v2m0 12v2"/></symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v7a2 2 0 0 0 2 2"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="ic-star" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 0C17.7 12 20 14 32 16 20 17.7 18 20 16 32 14.3 20 12 18 0 16 12 14.3 14 12 16 0Z"/></symbol>
+</defs></svg>
+<a class="skip" href="#about">Skip introduction</a>
+<div class="world" aria-hidden="true">
+  <div class="space">
+    <div class="planet"><div class="sun"></div></div>
+    <div class="space-shading"></div>
+  </div>
+  <div class="river"><div></div></div>
+  <div class="studio">
+    <div class="set">
+      <div class="room"></div>
+      <div class="warmth"></div>
+      <div class="display" data-active="exo">
+        <div class="screen urban">
+          <svg viewBox="0 0 300 180" fill="none" stroke="#f8d794" stroke-width="1.2"><path d="M35 151v-38l50-31 47 29v40m-67 0v-28h22v28m12-59V55l60-33v129m0-129 40 31v27l44 25v46m-42 0v-43l-24-13v56m22-71-40 21M117 63l23-13v15l-23 11zM117 88l23-13v15l-23 11zM25 151h254"/><circle cx="231" cy="54" r="21"/></svg>
+          <span>UrbanRoots Homes</span>
+        </div>
+        <div class="screen auto">
+          <svg viewBox="0 0 300 180" fill="none" stroke="currentColor"><g stroke-width="3"><path d="M65 62V35h28m114 0h28v27m0 60v26h-28M93 148H65v-26"/><path d="M112 105c0-49 76-49 76 0v15h-76Zm38-37V51m-29 54h4m25 0h4m22 0h4M107 128h86"/><circle cx="150" cy="48" r="4"/></g><path d="M51 90h198" stroke="#ffae56" stroke-width="2"/></svg>
+          <span>AutoGov AI</span>
+        </div>
+        <div class="screen exo">
+          <svg viewBox="0 0 420 185" role="img" aria-label="Illustration of a planet crossing a star, with a dip in brightness">
+            <defs>
+              <radialGradient id="starlight"><stop stop-color="#fffadf"/><stop offset=".64" stop-color="#ffdc89"/><stop offset="1" stop-color="#ff9442"/></radialGradient>
+              <radialGradient id="halo"><stop stop-color="#ffae36" stop-opacity=".85"/><stop offset=".56" stop-color="#fa8534" stop-opacity=".23"/><stop offset="1" stop-color="#ff8f3a" stop-opacity="0"/></radialGradient>
+              <radialGradient id="orb" cx="30%" cy="23%"><stop stop-color="#15447b"/><stop offset=".75" stop-color="#07132d"/><stop offset="1" stop-color="#01091b"/></radialGradient>
+            </defs>
+            <g fill="#bbe6ff" opacity=".7">
+              <circle cx="76" cy="44" r="1.4"/><circle cx="367" cy="48" r="1.7"/><circle cx="291" cy="25" r=".9"/>
+              <circle cx="95" cy="93" r=".8"/><circle cx="318" cy="104" r="1.25"/><circle cx="129" cy="20" r="1"/>
+              <path d="M126 59l1.2 5.8L133 66l-5.8 1.2L126 73l-1.2-5.8L119 66l5.8-1.2Z"/>
+            </g>
+            <circle cx="210" cy="65" r="78" fill="url(#halo)"/>
+            <circle cx="210" cy="65" r="43" fill="url(#starlight)"/>
+            <path d="M46 65H374" stroke="#b5d2ff" stroke-opacity=".42" stroke-dasharray="2 6"/>
+            <circle class="transit-orb" cx="210" cy="65" r="11" fill="url(#orb)" stroke="#a1d4ff" stroke-width=".9"/>
+            <g fill="none" stroke="#75bbff">
+              <path d="M44 127h332M44 148h332M44 169h332" opacity=".16"/>
+              <path d="M46 127H156C168 127 167 163 178 163 Q210 170 242 163C253 163 252 127 264 127H374" stroke-width="2.4" stroke-linecap="round"/>
+            </g>
+            <circle class="transit-point" cx="210" cy="127" r="4.5" fill="#fff"/>
+          </svg>
+          <span>Exoplanet Detection</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="shade"></div>
+  <canvas id="sky"></canvas>
+</div>
+<header class="header">
+  <a class="brand" aria-label="Tanishk Gupta home" href="#home"><img src="assets/mark.svg" alt="TG." width="68" height="42"></a>
+  <nav aria-label="Main navigation" id="nav">
+    <a href="#home" aria-current="location">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a class="mobile-only" href="#desk">Desk</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#awards">Awards</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <!-- Keep this filename when replacing the PDF. -->
+  <a class="resume" href="Tanishk-Gupta-Resume.pdf" download="Tanishk-Gupta-Resume.pdf" aria-label="Download résumé (PDF)"><span><span class="download-word">Download </span>Résumé</span><svg class="icon"><use href="#ic-download"/></svg></a>
+  <button type="button" class="menu mobile-only" aria-label="Open navigation" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
+</header>
+<main>
+  <section class="chapter hero" id="home" aria-label="Introduction">
+    <div class="identity">
+      <h1 aria-label="Tanishk Gupta"><span>TANISHK</span> <span>GUPTA<span class="period">.</span></span></h1>
+      <p class="role"><i></i>Software Engineer<i></i></p>
+    </div>
+    <div class="foot">
+      <div class="location"><svg class="icon"><use href="#ic-pin"/></svg><div>Guwahati, India<time id="time"></time></div></div>
+      <a href="#about" class="scroll"><i></i><span>Scroll to explore</span></a>
+      <div class="socials">
+        <a href="https://github.com/Tg-307" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="icon"><use href="#ic-github"/></svg></a>
+        <a href="https://www.linkedin.com/in/tanishk-gupta-44076b346/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="icon"><use href="#ic-linkedin"/></svg></a>
+        <a href="https://leetcode.com/u/tanishk_307/" target="_blank" rel="noopener" aria-label="LeetCode" title="LeetCode"><svg class="icon"><use href="#ic-leetcode"/></svg></a>
+        <a href="mailto:tanishkgupta0823@gmail.com" aria-label="Email Tanishk" title="Email"><svg class="icon"><use href="#ic-mail"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <!-- EDIT ABOUT -->
+  <section class="chapter about" id="about" aria-labelledby="bio-title">
+    <div class="bio intro">
+      <p class="eyebrow">About me</p>
+      <h2 id="bio-title">Hi, I’m Tanishk<span>.</span></h2>
+      <p>I’m a third-year Computer Science and Engineering student at IIIT Guwahati. I build full-stack applications and lead teams working on applied machine learning.</p>
+      <p>I use C++ for algorithms and data structures, and Python, Django and REST APIs to build scalable software. My work ranges from object-oriented web applications to end-to-end AI pipelines.</p>
+      <p class="availability">I’m looking for a software engineering internship for <strong>Summer 2027.</strong></p>
+      <div class="constellation">
+        <svg preserveAspectRatio="none" viewBox="0 0 1000 60" aria-hidden="true"><path d="M0 41 338 4 677 35 1000 0" fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+        <div><b>9.01</b><span>CGPA</span></div>
+        <div><b>700+</b><span>Problems solved</span></div>
+        <a href="https://leetcode.com/u/tanishk_307/" target="_blank" rel="noopener"><b>1819</b><span>LeetCode rating</span></a>
+      </div>
+    </div>
+    <div class="profile intro">
+      <button class="flip" id="flip" aria-pressed="false" aria-label="Flip portrait to view education" type="button">
+        <span class="card">
+          <span class="face front">
+            <span class="corners">TG <svg class="icon"><use href="#ic-star"/></svg></span>
+            <span class="orbit"><img src="assets/tanishk-gupta.webp" width="400" height="400" alt="Tanishk Gupta"></span>
+            <strong>Tanishk Gupta</strong>
+            <span class="code">IIIT Guwahati · 2028</span>
+            <span class="turn"><svg class="icon"><use href="#ic-flip"/></svg>View education</span>
+          </span>
+          <span class="face back" id="education" aria-hidden="true">
+            <span class="code">Education</span>
+            <strong>Indian Institute of Information Technology Guwahati</strong>
+            <span>Guwahati, Assam</span>
+            <span>B.Tech in Computer Science and Engineering</span>
+            <b>2024 – 2028 · CGPA 9.01</b>
+            <span class="school"><strong>Kanha Makhan Public School</strong>Mathura, Uttar Pradesh · CBSE</span>
+            <span>Class XII · 2024 · 93.8%<br>Class X · 2022 · 93.8%</span>
+            <span class="turn"><svg class="icon"><use href="#ic-flip"/></svg>View portrait</span>
+          </span>
+        </span>
+      </button>
+    </div>
+  </section>
+  <!-- EDIT EXPERIENCE -->
+  <section class="chapter experience" id="experience" aria-labelledby="experience-title">
+    <div class="intro">
+      <h2 id="experience-title">Experience<span>.</span></h2>
+      <div class="entries">
+        <button data-detail="noqs" aria-haspopup="dialog">
+          <span class="meta">Dec 2026 – Present</span><strong>NoQs Digital</strong>
+          <span>Software Development Engineer Intern</span>
+          <i><svg class="icon"><use href="#ic-plus"/></svg></i>
+        </button>
+        <button data-detail="trainer" aria-haspopup="dialog">
+          <span class="meta">Oct 2026 – Present</span><strong>Data Annotation</strong>
+          <span>Freelance AI Trainer</span>
+          <i><svg class="icon"><use href="#ic-plus"/></svg></i>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="chapter desk" id="desk" aria-labelledby="desk-title">
+    <h2 id="desk-title">My desk<span>.</span></h2>
+    <div class="spots">
+      <a href="#skills" class="spot" data-x=".219" data-y=".745"><i></i><span>Skills</span></a>
+      <a href="#projects" class="spot" data-x=".504" data-y=".494"><i></i><span>Projects</span></a>
+      <a href="#awards" class="spot" data-x=".80" data-y=".565"><i></i><span>Awards</span></a>
+    </div>
+    <p>Choose an object or keep scrolling.</p>
+  </section>
+  <!-- EDIT PROJECTS -->
+  <section class="chapter chapter-detail projects" id="projects" aria-labelledby="project-title">
+    <div class="intro">
+      <a class="eyebrow desk-link" href="#desk">My desk</a>
+      <h2 id="project-title">Projects<span>.</span></h2>
+      <div class="entries">
+        <button data-detail="exo" aria-haspopup="dialog">
+          <span class="meta">May 2026 · Team lead · 4 members</span>
+          <strong>Exoplanet Detection</strong>
+          <span>Finding single and repeating transits in NASA’s TESS and Kepler light curves.</span>
+          <i><svg class="icon"><use href="#ic-plus"/></svg></i>
+        </button>
+        <button data-detail="auto" aria-haspopup="dialog">
+          <span class="meta">Apr 2026 · Team lead · 3 members</span>
+          <strong>AutoGov AI</strong>
+          <span>A computer vision pipeline that turns images of civic issues into public complaints.</span>
+          <i><svg class="icon"><use href="#ic-plus"/></svg></i>
+        </button>
+        <button data-detail="urban" aria-haspopup="dialog">
+          <span class="meta">Feb 2026 · Team lead · 4 members</span>
+          <strong>UrbanRoots Homes</strong>
+          <span>Real estate management and analytics built on a 19-table MySQL database.</span>
+          <i><svg class="icon"><use href="#ic-plus"/></svg></i>
+        </button>
+      </div>
+    </div>
+  </section>
+  <!-- EDIT SKILLS -->
+  <section class="chapter chapter-detail skills" id="skills" aria-labelledby="skills-title">
+    <div class="intro">
+      <a class="eyebrow desk-link" href="#desk">My desk</a>
+      <h2 id="skills-title">Skills<span>.</span></h2>
+      <dl>
+        <div><dt>Languages</dt><dd>C++ (primary), Python, Java</dd></div>
+        <div><dt>Frameworks &amp; libraries</dt><dd>Django, Django REST Framework, scikit-learn, NumPy, Pandas, Matplotlib</dd></div>
+        <div><dt>Database</dt><dd>MySQL</dd></div>
+        <div><dt>Tools &amp; platforms</dt><dd>Git, GitHub, VS Code, Linux, Postman, AWS, Docker (basic), Kubernetes (basic)</dd></div>
+        <div><dt>Fundamentals</dt><dd>Data structures and algorithms (DSA), object-oriented programming (OOP), computer networks, operating systems, DBMS, cloud computing</dd></div>
+      </dl>
+    </div>
+  </section>
+  <!-- EDIT AWARDS -->
+  <section class="chapter chapter-detail awards" id="awards" aria-labelledby="awards-title">
+    <div class="intro">
+      <a class="eyebrow desk-link" href="#desk">My desk</a>
+      <h2 id="awards-title">Awards<span>.</span></h2>
+      <div class="switch" role="group" aria-label="Achievements and activities">
+        <button aria-pressed="true" aria-controls="highlights">Achievements</button>
+        <button aria-pressed="false" aria-controls="community">Campus life</button>
+      </div>
+      <div class="award-panels">
+      <div id="highlights">
+        <div class="item"><h3>3rd place · Cognizant AI Labs</h3><p>My team built AutoGov AI for the Agentic AI Hackathon.</p></div>
+        <div class="item"><h3>JEE Advanced &amp; JEE Main</h3><p>Advanced · AIR 8,146, top 0.5%<br>Main · AIR 17,404, top 1%</p></div>
+        <div class="item"><h3>700+ problems solved</h3><p>I focus on arrays, trees, graphs and dynamic programming. My <a target="_blank" rel="noopener" href="https://leetcode.com/u/tanishk_307/">LeetCode rating is 1819</a>.</p></div>
+        <div class="item"><h3>ISRO Bharatiya Antariksh Hackathon 2026</h3><p>I led a team of four at BAH 2026. <button class="project-inline" data-detail="exo" aria-haspopup="dialog">Explore our exoplanet pipeline</button>.</p></div>
+      </div>
+      <div id="community" aria-hidden="true" inert>
+        <div class="item"><h3>E-Cell INIZIO</h3><p>As a web development team member, I built the official website for the flagship entrepreneurship event.</p></div>
+        <div class="item"><h3>Internal Committee (POSH)</h3><p>Committee member at IIIT Guwahati.</p></div>
+        <div class="item"><h3>MUN Society</h3><p>Public relations team member at IIIT Guwahati.</p></div>
+      </div>
+      </div>
+    </div>
+  </section>
+  <!-- EDIT CONTACT -->
+  <section class="chapter contact" id="contact" aria-labelledby="contact-title">
+    <div class="connect">
+      <h2 id="contact-title">Let’s connect<span>.</span></h2>
+      <p>I’m open to software engineering internships for Summer 2027.</p>
+      <div class="contact-info">
+        <span><a href="mailto:tanishkgupta0823@gmail.com">tanishkgupta0823@gmail.com</a>
+        <button id="copy" type="button" aria-label="Copy email address" title="Copy email address"><svg class="icon"><use href="#ic-copy"/></svg></button><small id="copied" role="status"></small></span>
+        <a href="tel:+918279793749">+91 8279793749</a>
+      </div>
+      <div class="badges">
+        <a href="https://www.linkedin.com/in/tanishk-gupta-44076b346/" class="linkedin" target="_blank" rel="noopener"><svg class="icon"><use href="#ic-linkedin"/></svg><strong>LinkedIn</strong><span>Tanishk Gupta</span></a>
+        <a href="https://github.com/Tg-307" class="github" target="_blank" rel="noopener"><svg class="icon"><use href="#ic-github"/></svg><strong>GitHub</strong><span>Tg-307</span></a>
+        <a href="https://leetcode.com/u/tanishk_307/" class="leetcode" target="_blank" rel="noopener"><svg class="icon"><use href="#ic-leetcode"/></svg><strong>LeetCode</strong><span>tanishk_307</span></a>
+      </div>
+    </div>
+    <footer>
+      <span>Guwahati, India · 781015</span>
+      <div><a href="https://www.geeksforgeeks.org/profile/tanishkgl63u" rel="noopener" target="_blank">GeeksforGeeks</a><a href="https://tarsier-wxm049.my.canva.site/" rel="noopener" target="_blank">Earlier portfolio</a></div>
+      <a href="#home">Back to top</a>
+    </footer>
+  </section>
+</main>
+<dialog id="details" aria-labelledby="detail-title">
+  <div class="dialog-bar"><span class="eyebrow"></span><button class="close" aria-label="Close details" autofocus><svg class="icon"><use href="#ic-cross"/></svg></button></div>
+  <div class="detail-copy"></div>
+</dialog>
+<!-- EDIT DETAILS for each job and project below. Keep the template IDs intact. -->
+<template id="noqs" data-label="Experience">
+  <h2 id="detail-title">NoQs Digital<span>.</span></h2>
+  <p class="byline">Software Development Engineer Intern · Dec 2026 – Present</p>
+  <h3>Scan &amp; Order</h3>
+  <p>I built responsive components for the Scan &amp; Order interface using HTML, CSS, JavaScript and basic React. I added asynchronous menu search and managed state on the client.</p>
+  <h3>Menu and order APIs</h3>
+  <p>I developed RESTful routes in Node.js and Express, validated incoming requests, used parameterized SQL queries to prevent injection and configured CORS.</p>
+  <h3>Database and performance</h3>
+  <p>I designed normalized SQL tables for merchants, branches and orders with foreign keys and indexes. I also helped test the APIs and worked on caching to speed up lookups.</p>
+</template>
+<template id="trainer" data-label="Experience">
+  <h2 id="detail-title">Data Annotation<span>.</span></h2>
+  <p class="byline">Freelance AI Trainer · Oct 2026 – Present</p>
+  <h3>Testing generated code</h3>
+  <p>I designed adversarial coding prompts based on real source code to expose logic errors and missed edge cases in solutions generated by large language models. I then debugged those solutions and wrote corrected implementations.</p>
+  <h3>Comparing solutions</h3>
+  <p>I evaluated AI coding responses side by side and ranked them on algorithmic correctness, edge-case handling and code quality across technical tasks.</p>
+</template>
+<template id="exo" data-label="ISRO Bharatiya Antariksh Hackathon">
+  <h2 id="detail-title">Exoplanet Detection &amp; Classification Pipeline<span>.</span></h2>
+  <p class="byline">ISRO BAH · May 2026<br>Team lead · 4 members</p>
+  <h3>What if a planet crosses its star only once?</h3>
+  <p>A passing planet briefly dims a star. For planets with long orbits, NASA’s TESS or Kepler telescope may record just one dip. I led a four-person team that built a Python pipeline to find both single and repeating transits in noisy light curves.</p>
+  <h3>Two ways to check a signal</h3>
+  <p>We removed stellar noise, used Transit Least Squares (TLS) to find repeating dips and ran a separate search for single transits. One model learned from real observations and another from simulated transits. We combined their predictions into a consensus score to prioritize candidates.</p>
+  <h3>Testing alternative explanations</h3>
+  <p>A six-class Random Forest helped distinguish planet candidates from eclipsing stars, instrument noise and other signals. We used Bayesian MCMC fitting to estimate transit parameters and checked the false positive probability (FPP) for each candidate.</p>
+  <p>Our diagnostic plots show phase-folded transit fits, changes in the light source’s position and posterior uncertainty bands so reviewers can judge the evidence behind each classification.</p>
+  <p class="tools">Python · scikit-learn · Astropy · Lightkurve · TLS · emcee</p>
+  <a class="repo" href="https://github.com/Tg-307/Exoplanet-Detetion-System" target="_blank" rel="noopener"><svg class="icon"><use href="#ic-github"/></svg>View on GitHub</a>
+</template>
+<template id="urban" data-label="DBMS course project">
+  <h2 id="detail-title">UrbanRoots Homes<span>.</span></h2>
+  <p class="byline">Real Estate Management System · Feb 2026<br>Team lead · 4 members</p>
+  <h3>Working with an existing database</h3>
+  <p>I led a four-person team building a full-stack real estate platform. We integrated Django with an existing 19-table MySQL database while keeping the schema intact. Administrators, managers and agents each had role-based access.</p>
+  <h3>Property sales and rentals</h3>
+  <p>I implemented composite primary keys, enforced referential integrity and built transaction workflows that kept sales and rentals atomic and data consistent during concurrent use.</p>
+  <h3>Authentication and reporting</h3>
+  <p>I built JWT authentication, session-based login and REST API services. I automated buyer-interest cleanup and built a dashboard for property insights, user activity and operational reports.</p>
+  <p class="tools">Django · Python · MySQL · Django REST Framework · JWT</p>
+  <a class="repo" href="https://github.com/Tg-307/Real-Estate-Website" target="_blank" rel="noopener"><svg class="icon"><use href="#ic-github"/></svg>View on GitHub</a>
+</template>
+<template id="auto" data-label="Cognizant Agentic AI Hackathon">
+  <h2 id="detail-title">AutoGov AI<span>.</span></h2>
+  <p class="byline">3rd place · Cognizant AI Labs · Apr 2026<br>Team lead · 3 members</p>
+  <h3>From an image to a complaint</h3>
+  <p>I led a three-person team building a prototype that detects civic issues and automates public grievances. We used fine-tuned YOLO, CLIP and BLIP models for real-time detection, contextual understanding and image interpretation.</p>
+  <h3>Routing and escalation</h3>
+  <p>I built an end-to-end pipeline to generate and categorize complaints, route them to the appropriate authorities and escalate them when needed.</p>
+  <h3>Simulated responses</h3>
+  <p>The prototype detected potholes, accidents, medical emergencies, crime and fire. We simulated routing, automated responses and notifications to demonstrate what would happen after detection.</p>
+  <p class="tools">JavaScript · Python · HTML · CSS · YOLO · CLIP · BLIP</p>
+  <a class="repo" href="https://github.com/Tg-307/AutoGov-AI-Project" target="_blank" rel="noopener"><svg class="icon"><use href="#ic-github"/></svg>View on GitHub</a>
+</template>
+</body>
+</html>
